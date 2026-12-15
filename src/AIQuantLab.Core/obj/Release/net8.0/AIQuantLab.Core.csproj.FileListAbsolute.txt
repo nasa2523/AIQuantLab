@@ -1,0 +1,4 @@
+F:\app\AIQuantLab-Milestone0-Source\AIQuantLab\src\AIQuantLab.Core\obj\Release\net8.0\AIQuantLab.Core.GeneratedMSBuildEditorConfig.editorconfig
+F:\app\AIQuantLab-Milestone0-Source\AIQuantLab\src\AIQuantLab.Core\obj\Release\net8.0\AIQuantLab.Core.AssemblyInfoInputs.cache
+F:\app\AIQuantLab-Milestone0-Source\AIQuantLab\src\AIQuantLab.Core\obj\Release\net8.0\AIQuantLab.Core.AssemblyInfo.cs
+F:\app\AIQuantLab-Milestone0-Source\AIQuantLab\src\AIQuantLab.Core\obj\Release\net8.0\AIQuantLab.Core.csproj.CoreCompileInputs.cache

@@ -1,0 +1,7 @@
+﻿{
+"sdk": {
+"version": "",
+"rollForward": "latestPatch",
+"allowPrerelease": false
+}
+}

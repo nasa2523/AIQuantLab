@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <LabFramework>net8.0</LabFramework>
+    <LabExtensionsVersion>8.0.0</LabExtensionsVersion>
+    <TargetFramework>$(LabFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <Version>1.0.0</Version>
+      <CetCompat>false</CetCompat>
+  </PropertyGroup>
+</Project>
